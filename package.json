@@ -1,0 +1,23 @@
+{
+  "name": "nightfall",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "test:browser": "node checks/browser.js",
+    "build:pages": "node scripts/pages.js",
+    "test:peer": "npm run build:pages && node checks/peer.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "description": "NightFall multiplayer",
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}
